@@ -95,7 +95,7 @@
 
   <header>
     <h1>Calorie Counter: packaged food data</h1>
-    <p class="updated">Updated 2026-12-14 · 19,173 products</p>
+    <p class="updated">Updated 2026-12-15 · 19,172 products</p>
   </header>
 
   <div class="lede">
@@ -104,7 +104,7 @@
   </div>
 
   <h2 id="download">Download</h2>
-  <p><a href="open-food-data.csv" download>open-food-data.csv</a> (2.7 MB, 19,173 products, UTF-8, comma-separated, one product per row).</p>
+  <p><a href="open-food-data.csv" download>open-food-data.csv</a> (2.7 MB, 19,172 products, UTF-8, comma-separated, one product per row).</p>
 
   <h2 id="licence">Licence</h2>
   <p>© Open Food Facts contributors. This product list is made available under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>. Any rights in individual contents of the database are licensed under the <a href="https://opendatacommons.org/licenses/dbcl/1-0/">Database Contents License (DbCL) 1.0</a>.</p>
@@ -116,9 +116,10 @@
     <li>Left out dietary supplements, products with no values, and products whose values fall outside the plausible range for their kind of food.</li>
     <li>Tidied names: removed pack sizes, rewrote ALL-CAPS names, and added the brand where the name lacked it.</li>
     <li>Merged different pack sizes of the same product into one row.</li>
+    <li>Corrected products whose label had been entered per serving instead of per 100 g: their values are scaled to 100 g using the product's own serving size.</li>
     <li>Sorted each product into one of the app's 16 food groups and picked a typical serving.</li>
   </ul>
-  <p>Nutrition values are as entered on Open Food Facts, rounded to one decimal place (energy and sodium to whole numbers). Labels change and volunteers can make mistakes: check the pack.</p>
+  <p>Apart from those corrections, nutrition values are as entered on Open Food Facts, rounded to one decimal place (energy and sodium to whole numbers). Labels change and volunteers can make mistakes: check the pack.</p>
 
   <h2 id="columns">Columns</h2>
   <ul>
